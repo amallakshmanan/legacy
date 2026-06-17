@@ -1,0 +1,62 @@
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: medium;
+    font-style: normal;
+}
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: .95rem;
+  padding: 14px 26px;
+  border-radius: 40px;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease), background .35s var(--ease);
+  will-change: transform;
+}
+
+.btn .btn-arrow {
+  display: inline-flex;
+  transition: transform .35s var(--ease);
+}
+
+.btn:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+.btn-dark {
+  background: var(--ink);
+  color: #fff;
+  box-shadow: 0 14px 30px -12px rgba(16, 62, 73, .6);
+}
+
+.btn-dark:hover {
+  box-shadow: 0 20px 44px -12px rgba(16, 62, 73, .75);
+  transform: translateY(-3px);
+}
+
+.btn-light {
+  background: #fff;
+  color: var(--ink);
+}
+
+.btn-light:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px -16px rgba(0, 0, 0, .4);
+}
+
+.btn-pill {
+  padding: 11px 22px;
+}
+
+.nav-cta {
+  background: #123E4B;
+  color: #fff;
+}
+
+.nav-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px -12px rgba(16, 62, 73, .7);
+}
