@@ -14,8 +14,10 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <!-- Before </body> -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 </head>
@@ -28,23 +30,48 @@
         <div class="container">
             <div class="nav-wrap">
                 <a href="#" class="brand" aria-label="Stories of Legacy home">
-                    <img src="assets/images/logo.png" width="190" height="54" alt="Stories of Legacy logo" class="logo"
-                        onerror="this.style.fontSize='18px';this.style.fontWeight='700';this.outerHTML='<span style=\'font-size:18px;font-weight:700;color:#123E4B\'>Stories of Legacy</span>'" />
+                    <img src="assets/images/logo.png" width="190" height="54" alt="Stories of Legacy logo"
+                        class="logo" />
                 </a>
                 <nav class="main-nav" aria-label="Primary">
                     <ul>
-                        <li><a href="#hero" class="nav-link is-active">Home</a></li>
-                        <li><a href="#services" class="nav-link">Services</a></li>
-                        <li><a href="#about" class="nav-link">About us</a></li>
-                        <li><a href="#work" class="nav-link">Works</a></li>
+                        <li><a href="#" class="nav-link is-active">Home</a></li>
+                        <li><a href="#why-section" class="nav-link">Services</a></li>
+                        <li><a href="#about-section" class="nav-link">About us</a></li>
+                        <li><a href="#works" class="nav-link">Works</a></li>
                         <li><a href="#sol" class="nav-link">Careers</a></li>
                         <li><a href="#sol" class="nav-link">SOL School</a></li>
+                        <a href="#contact" class="btn btn-pill nav-cta magnetic">Contact US</a>
                     </ul>
-                    <a href="#contact" class="btn btn-pill nav-cta magnetic">Contact US</a>
+                    
                 </nav>
             </div>
         </div>
     </header>
+    <div class="mob-header">
+         <ul>
+                        <li><a href="#" class="nav-link is-active">Home</a></li>
+                        <li><a href="#why-section" class="nav-link">Services</a></li>
+                        <li><a href="#about-section" class="nav-link">About us</a></li>
+                        <li><a href="#works" class="nav-link">Works</a></li>
+                        <li><a href="#sol" class="nav-link">Careers</a></li>
+                        <li><a href="#sol" class="nav-link">SOL School</a></li>
+                        <a href="#contact" class="btn btn-pill nav-cta magnetic">Contact US</a>
+                    </ul>
+         <div class="container">
+            <div class="nav-wrap">
+                <a href="#" class="brand" aria-label="Stories of Legacy home">
+                    <img src="assets/images/logo.png" width="190" height="54" alt="Stories of Legacy logo"
+                        class="logo" />
+                </a>
+                <div class="ham">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+</svg>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <main>
         <!-- ============ Hero ============ -->
@@ -167,18 +194,17 @@
             </div>
         </section>
         <section class="about-section" id="about-section">
+            <div class="bird">
 
+                <svg width="1139" height="780" viewBox="0 0 1139 780" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M1139 509.664C1031.26 505.42 944.035 445.961 840.62 446.949C822.415 482.26 805.703 517.474 786.567 551.312C708.531 689.397 588.985 768.12 431.768 776.608C297.546 783.857 162.567 777.345 27.9186 776.298C20.9777 776.24 14.095 770.29 0 763.759C4.09085 747.344 6.01025 728.371 13.397 711.82C60.1606 607.069 104.578 501.059 156.867 399.099C194.616 325.493 242.213 256.77 287.813 187.427C305.03 161.225 327.636 138.104 350.01 115.817C514.07 -47.3849 730.982 -37.4235 877.903 141.244C935.718 211.556 989.655 285.046 1045.24 357.179C1071.82 391.676 1099.06 425.728 1123.97 461.387C1131.61 472.318 1132.54 487.938 1139 509.644V509.664Z"
+                        fill="#7CA8A7" fill-opacity="0.2" />
+                </svg>
+
+            </div>
             <div class="container">
-                <div class="bird">
 
-                    <svg width="1139" height="780" viewBox="0 0 1139 780" fill="none"
-                        xmlns="http://www.w3.org/2000/svg">
-                        <path
-                            d="M1139 509.664C1031.26 505.42 944.035 445.961 840.62 446.949C822.415 482.26 805.703 517.474 786.567 551.312C708.531 689.397 588.985 768.12 431.768 776.608C297.546 783.857 162.567 777.345 27.9186 776.298C20.9777 776.24 14.095 770.29 0 763.759C4.09085 747.344 6.01025 728.371 13.397 711.82C60.1606 607.069 104.578 501.059 156.867 399.099C194.616 325.493 242.213 256.77 287.813 187.427C305.03 161.225 327.636 138.104 350.01 115.817C514.07 -47.3849 730.982 -37.4235 877.903 141.244C935.718 211.556 989.655 285.046 1045.24 357.179C1071.82 391.676 1099.06 425.728 1123.97 461.387C1131.61 472.318 1132.54 487.938 1139 509.644V509.664Z"
-                            fill="#7CA8A7" fill-opacity="0.2" />
-                    </svg>
-
-                </div>
                 <div class="row">
                     <div class="col-md-6">
                         <div class="col-wrap">
@@ -413,68 +439,381 @@
             <!-- horizontal scroll end -->
         </section>
 
-        <section class="choose-section" id="choose-section">
-            <div class="bird">
 
-                <svg width="516" height="353" viewBox="0 0 1139 780" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path
-                        d="M1139 509.664C1031.26 505.42 944.035 445.961 840.62 446.949C822.415 482.26 805.703 517.474 786.567 551.312C708.531 689.397 588.985 768.12 431.768 776.608C297.546 783.857 162.567 777.345 27.9186 776.298C20.9777 776.24 14.095 770.29 0 763.759C4.09085 747.344 6.01025 728.371 13.397 711.82C60.1606 607.069 104.578 501.059 156.867 399.099C194.616 325.493 242.213 256.77 287.813 187.427C305.03 161.225 327.636 138.104 350.01 115.817C514.07 -47.3849 730.982 -37.4235 877.903 141.244C935.718 211.556 989.655 285.046 1045.24 357.179C1071.82 391.676 1099.06 425.728 1123.97 461.387C1131.61 472.318 1132.54 487.938 1139 509.644V509.664Z"
-                        fill="#7CA8A7" fill-opacity="0.2" />
-                </svg>
+        <section class="section">
+            <div class="container">
+                <div class="text-center">
+                    <h2>
+                        Our Trusted Clients
+                    </h2>
+                    <p>
+                        Trusted by Visionaries & Businesses
+                    </p>
+                </div>
+            </div>
+            <div class="logos">
+                <div class="logos-slide">
+                    <img src="https://tmb001.vercel.app/images/partners/logo-pointsmaker.png" />
+                    <img src="https://tmb001.vercel.app/images/partners/logo-buyersforpoints.png" />
+                    <img src="https://tmb001.vercel.app/images/partners/logo-dealandrunner.png" />
+                    <img src="https://tmb001.vercel.app/images/partners/logo-buyformeretail.png" />
+                    <img src="https://tmb001.vercel.app/images/partners/logo-buyinggroup.png" />
+                    <img src="https://tmb001.vercel.app/images/partners/logo-embdeals.png" />
+                    <img src="https://tmb001.vercel.app/images/partners/logo-buygetrewards.png" />
+                    <img src="https://tmb001.vercel.app/images/partners/logo-maxoutdeals.png" />
+                    <img src="https://tmb001.vercel.app/images/partners/logo-mysbuyinggroup.png" />
+                    <img src="https://tmb001.vercel.app/images/partners/logo-closeoutnj.png" />
+                </div>
+
 
             </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-6">
-                        <div class="subtitle">
-                            Why Choose Us
-                        </div>
-                        <h2>
-                            What Makes Us Different? </h2>
+        </section>
 
+
+        <section class="section sol-section">
+            <div class="container">
+                <div class="sol-content">
+                    <div class="subtitle">
+                        Sol School
                     </div>
-                    <div class="col-md-6">
-                        <div class="features">
-                            <ul class="features-list">
-                                <li>Data-Driven Strategies</li>
-                                <li>Creative & Innovative Campaigns</li>
-                                <li>Transparent Reporting</li>
-                                <li>Experienced Marketing Professionals</li>
-                                <li>Customized Solutions for Every Business</li>
-                                <li>Proven Track Record of Growth</li>
-                            </ul>
+                    <h2>
+                        Shaping the Next Generation of Digital Professionals </h2>
+                    <p><strong>Learn from Industry Experts. Build Your Digital Legacy.</strong></p>
+                    <p>
+                        SOL School is the professional learning division of Stories of Legacy, offering AI-powered,
+                        agency-based digital marketing education. Through practical training, live projects, industry
+                        mentorship, and internship opportunities, we help students and professionals develop the skills
+                        needed to succeed in today's digital world.
+                    </p>
+                    <a href="#contact" class="btn btn-pill nav-cta magnetic">Explore SOL School
+                        <svg class="btn-arrow" width="14" height="13" viewBox="0 0 14 13" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M5.56641 0.908203L6.21094 0.263672C6.50391 0 6.94336 0 7.20703 0.263672L12.9199 5.94727C13.1836 6.24023 13.1836 6.67969 12.9199 6.94336L7.20703 12.6562C6.94336 12.9199 6.50391 12.9199 6.21094 12.6562L5.56641 12.0117C5.30273 11.7188 5.30273 11.2793 5.56641 10.9863L9.11133 7.61719H0.703125C0.292969 7.61719 0 7.32422 0 6.91406V5.97656C0 5.5957 0.292969 5.27344 0.703125 5.27344H9.11133L5.56641 1.93359C5.30273 1.64062 5.27344 1.20117 5.56641 0.908203Z"
+                                fill="#123e4b" />
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+        <section class="works"  id="works">
+            <div class="container">
+                <div class="text-center">
+                    <h2>Creating Digital Experiences That Drive Results</h2>
+                    <p>
+                        Trusted by Visionaries & Businesses
+                    </p>
+                </div>
+
+            </div>
+            <div class="slider-wrap">
+                <div class="work-slider">
+                    <div>
+                        <div class="ws-item">
+                            <img src="assets/images/poster1.jpg" alt="">
+                        </div>
+                    </div>
+                    <div>
+                        <div class="ws-item">
+                            <img src="assets/images/poster2.jpg" alt="">
+                        </div>
+                    </div>
+                    <div>
+                        <div class="ws-item">
+                            <img src="assets/images/poster3.jpg" alt="">
+                        </div>
+                    </div>
+                    <div>
+                        <div class="ws-item">
+                            <img src="assets/images/poster1.jpg" alt="">
+                        </div>
+                    </div>
+                    <div>
+                        <div class="ws-item">
+                            <img src="assets/images/poster2.jpg" alt="">
+                        </div>
+                    </div>
+                    <div>
+                        <div class="ws-item">
+                            <img src="assets/images/poster3.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots"></div>
+            </div>
+
+        </section>
+
+
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="testimonials">
+                    <div class="testimonial-slider">
+                        <div>
+                            <div class="testimonial-content">
+                                <div class="ts-image">
+                                    <img src="assets/images/t1.jpg" alt="">
+                                    <h3 class="person-name">Robert Downey</h3>
+                                    <div class="w-border"></div>
+                                    <div class="w-gradient"></div>
+                                </div>
+
+                                <div class="ts-info">
+                                    <span class="subtitle">Testimonials</span>
+
+                                    <div class="stars">
+                                        ★★★★★
+                                    </div>
+
+                                    <h2>
+                                        Marketing Director,<br>
+                                        BrightWave Solutions
+                                    </h2>
+
+                                    <p>
+                                        Stories of Legacy transformed our online presence with a clear strategy and
+                                        exceptional creative work. Within a few months, we saw a significant increase in
+                                        engagement and qualified leads.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="testimonial-content">
+                                <div class="ts-image">
+                                    <img src="assets/images/t2.jpg" alt="">
+                                    <h3 class="person-name">Sarah Wilson</h3>
+                                    <div class="w-border"></div>
+                                    <div class="w-gradient"></div>
+                                </div>
+
+                                <div class="ts-info">
+                                    <span class="subtitle">Testimonials</span>
+
+                                    <div class="stars">
+                                        ★★★★★
+                                    </div>
+
+                                    <h2>
+                                        CEO,<br>
+                                        Growth Labs
+                                    </h2>
+
+                                    <p>
+                                        Their team delivered outstanding results and increased our conversions
+                                        significantly.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="testimonial-content">
+                                <div class="ts-image">
+                                    <img src="assets/images/t3.jpg" alt="">
+                                    <h3 class="person-name">Michael Ross</h3>
+                                    <div class="w-border"></div>
+                                    <div class="w-gradient"></div>
+                                </div>
+
+                                <div class="ts-info">
+                                    <span class="subtitle">Testimonials</span>
+
+                                    <div class="stars">
+                                        ★★★★★
+                                    </div>
+
+                                    <h2>
+                                        Founder,<br>
+                                        Nova Agency
+                                    </h2>
+
+                                    <p>
+                                        Amazing communication and execution from start to finish.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="testimonial-content">
+                                <div class="ts-image">
+                                    <img src="assets/images/t1.jpg" alt="">
+                                    <h3 class="person-name">Robert Downey</h3>
+                                    <div class="w-border"></div>
+                                    <div class="w-gradient"></div>
+                                </div>
+
+                                <div class="ts-info">
+                                    <span class="subtitle">Testimonials</span>
+
+                                    <div class="stars">
+                                        ★★★★★
+                                    </div>
+
+                                    <h2>
+                                        Marketing Director,<br>
+                                        BrightWave Solutions
+                                    </h2>
+
+                                    <p>
+                                        Stories of Legacy transformed our online presence with a clear strategy and
+                                        exceptional creative work. Within a few months, we saw a significant increase in
+                                        engagement and qualified leads.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container">
+                        <div class="testimonial-thumbs">
+                            <img src="assets/images/t1.jpg" class="active" data-slide="0">
+                            <img src="assets/images/t2.jpg" data-slide="1">
+                            <img src="assets/images/t3.jpg" data-slide="2">
+                            <img src="assets/images/t1.jpg" data-slide="3">
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section class="marquee">
-    <div class="marquee__inner" aria-hidden="true" ref="inner">
-      <div class="marquee__part">
-        food wine fish beef vegetables 
-      </div>
-      <div class="marquee__part">
-        food wine fish beef vegetables 
-      </div>
-      <div class="marquee__part">
-        food wine fish beef vegetables 
-      </div>
-      <div class="marquee__part">
-        food wine fish beef vegetables 
-      </div>
-      <div class="marquee__part">
-        food wine fish beef vegetables 
-      </div>
-      <div class="marquee__part">
-        food wine fish beef vegetables 
-      </div>
-    </div>
-</section>
+
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="col-wrap">
+                            <div class="why-content">
+                                <div>
+                                    <div class="subtitle">
+                                        Contact Us
+                                    </div>
+                                    <h2>
+                                        Ready to Grow Your Business?
+                                    </h2>
+                                    <p>
+                                        Let's create a digital strategy that drives traffic, generates leads, and
+                                        delivers measurable results.
+                                    </p>
+                                    <form action="">
+                                        <div class="f-row">
+                                            <input type="text" class="f-input" placeholder="Full Name">
+                                            <input type="email" class="f-input" placeholder="Email Address">
+                                            <input type="text" class="f-input" placeholder="Mobile Number">
+                                            <input type="text" class="f-input" placeholder="City">
+                                        </div>
+                                        <textarea name="message" id="message" placeholder="Message"></textarea>
+                                        <a href="#contact" class="btn btn-pill nav-cta magnetic"
+                                            style="translate: none; rotate: none; scale: none; transform: translate(0px);">Submit
+                                            <svg class="btn-arrow" width="14" height="13" viewBox="0 0 14 13"
+                                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M5.56641 0.908203L6.21094 0.263672C6.50391 0 6.94336 0 7.20703 0.263672L12.9199 5.94727C13.1836 6.24023 13.1836 6.67969 12.9199 6.94336L7.20703 12.6562C6.94336 12.9199 6.50391 12.9199 6.21094 12.6562L5.56641 12.0117C5.30273 11.7188 5.30273 11.2793 5.56641 10.9863L9.11133 7.61719H0.703125C0.292969 7.61719 0 7.32422 0 6.91406V5.97656C0 5.5957 0.292969 5.27344 0.703125 5.27344H9.11133L5.56641 1.93359C5.30273 1.64062 5.27344 1.20117 5.56641 0.908203Z"
+                                                    fill="white"></path>
+                                            </svg>
+                                        </a>
+                                    </form>
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+                    <div class="col-md-6">
+                        <div class="contact-img">
+                            <img src="assets/images/contact.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <a href="#" class="brand" aria-label="Stories of Legacy home">
+                        <img src="assets/images/logo.png" width="190" height="54" alt="Stories of Legacy logo"
+                            class="logo" />
+                    </a>
+                    <p>
+                        We help brands grow through strategic digital marketing, creative storytelling, and data-driven
+                        campaigns. From branding and content creation to performance marketing, we turn ideas into
+                        measurable business results.
+                    </p>
+                    <div class="social">
+                        <a href=""><img src="assets/images/instagram.png" alt=""></a>
+                        <a href=""><img src="assets/images/fb.png" alt=""></a>
+                        <a href=""><img src="assets/images/linkedin.png" alt=""></a>
+                        <a href=""><img src="assets/images/x.png" alt=""></a>
+                        <a href=""><img src="assets/images/youtube.png" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="footer-menu">
+                        <div class="fm-wrap">
+                            <h4>
+                                Services
+                            </h4>
+                            <ul>
+                                <li>
+                                    <a href="">
+                                        Search Engine Optimization (SEO)
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Social Media Marketing
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">Performance</a>
+                                </li>
+                                <li>
+                                    <a href="">Content Marketing</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="fm-wrap">
+                            <h4>
+                                Quick Links
+                            </h4>
+                            <ul>
+                                <li>
+                                    <a href="">
+                                        Home
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        About us
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">Services</a>
+                                </li>
+                                <li>
+                                    <a href="">Work</a>
+                                </li>
+                                <li>
+                                    <a href="">Work</a>
+                                </li>
+                                <li>
+                                    <a href="">Clients</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
 
+            </div>
+        </div>
+        <img src="assets/images/footer-bg.png" alt="" class="footer-bg">
     </footer>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
     <script src="assets/js/script.js"></script>
 </body>
 
