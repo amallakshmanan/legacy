@@ -78,6 +78,14 @@ $(document).ready(function () {
 
   $('.ham').on('click', function () {
   $('.mob-header').toggleClass('show');
+    $('body').toggleClass('overflow-hidden');
+});
+$(window).on('scroll', function () {
+  if ($(this).scrollTop() > 100) {
+    $('header,.mob-header').addClass('no-scroll');
+  } else {
+    $('header,.mob-header').removeClass('no-scroll');
+  }
 });
 });
 gsap.registerPlugin(ScrollTrigger);
@@ -119,6 +127,14 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     repeat: -1,
     delay: 1.2,
   });
+  gsap.to(".shadow", {
+    y: -12,
+    duration: 3.6,
+    ease: "sine.inOut",
+    yoyo: true,
+    repeat: -1,
+    delay: 1.2,
+  });
   gsap.to(".small", {
     y: -8,
     duration: 4.2,
@@ -141,31 +157,30 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     delay: 0.2,
   });
 
-  // 6. Counter number roll-up
   ScrollTrigger.create({
-    trigger: ".counter",
-    start: "top 85%",
-    once: true,
-    onEnter() {
-      document
-        .querySelectorAll(".counter-number[data-target]")
-        .forEach((el) => {
-          const end = +el.dataset.target;
-          const suffix = el.dataset.suffix || "";
-          gsap.fromTo(
-            { val: 0 },
-            { val: end },
-            {
-              duration: 2,
-              ease: "power2.out",
-              onUpdate() {
-                el.textContent = Math.round(this.targets()[0].val) + suffix;
-              },
-            }
-          );
+  trigger: ".counter",
+  start: "top 85%",
+  once: true,
+  onEnter() {
+    document
+      .querySelectorAll(".counter-number[data-target]")
+      .forEach((el) => {
+        const end = Number(el.dataset.target);
+        const suffix = el.dataset.suffix || "";
+
+        const obj = { val: 0 };
+
+        gsap.to(obj, {
+          val: end,
+          duration: 2,
+          ease: "power2.out",
+          onUpdate() {
+            el.textContent = Math.round(obj.val) + suffix;
+          },
         });
-    },
-  });
+      });
+  },
+});
 
   // 7. Magnetic effect on .magnetic elements
   document.querySelectorAll(".magnetic").forEach((el) => {

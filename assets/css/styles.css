@@ -7,6 +7,12 @@ body {
   font-size: 16px;
   overflow-x: hidden;
 }
+body.overflow-hidden{
+  overflow: hidden;
+}
+html {
+  scroll-behavior: smooth;
+}
 :root {
   --ease: cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -64,7 +70,14 @@ body {
   transform: translateY(-2px);
   box-shadow: 0 12px 26px -12px rgba(16, 62, 73, 0.7);
 }
-
+.no-scroll {
+  position: fixed;
+  z-index: 99;
+  background: #fff;
+  width: 100%;
+  left: 0;
+  top: 0;
+}
 ul {
   list-style: none;
   padding: 0;
@@ -79,12 +92,20 @@ a {
   text-decoration: none;
 }
 .container {
-  max-width: 1400px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
   position: relative;
 }
-
+p strong {
+  color: #052c47;
+  display: block;
+  margin-bottom: 12px;
+}
+.sol-content p strong {
+  color: #fff;
+  
+}
 .main-nav {
   display: flex;
   gap: 30px;
@@ -105,6 +126,7 @@ a {
 .nav-link {
   display: inline-block;
   transition: transform 0.3s ease;
+  position: relative;
 }
 
 .nav-link:hover {
@@ -112,13 +134,40 @@ a {
   font-weight: 600;
 }
 
+.nav-link::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  width: 1px;
+  height: 16px;
+  background: #000;
+
+  transform: translateY(-20px);
+  opacity: 0;
+  visibility: hidden;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease,
+    visibility 0s linear 0.2s;
+}
+
+.nav-link:hover::before {
+  transform: translateY(2px);
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
 h1 {
   font-size: 46px;
   color: #123e4b;
-  font-weight: 300;
+  font-weight: 200;
   margin: 0;
 }
-
+h1 strong{
+  font-weight: 600;
+}
 p {
   line-height: 26px;
   margin: 0;
@@ -143,17 +192,28 @@ p {
 .small {
   position: absolute;
   top: 28%;
+  z-index: 9;
 }
 .big {
   position: relative;
   width: max-content;
   left: 100px;
 }
+.big > img {
+  position: relative;
+  z-index: 9;
+}
+.shadow {
+    position: absolute;
+  bottom: -5px;
+  left: 9px;
+}
 .middle {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-62%, -74%);
+  z-index: 9;
 }
 
 .hero-content {
@@ -803,7 +863,7 @@ h4 {
   width: 100%;
   height: calc(100% - 98px);
   background: #fff;
-  z-index: 9;
+  z-index: 99;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1016,4 +1076,32 @@ footer .container {
   width: 60px;
   height: 60px;
 }
+}
+.testimonial-thumbs .slick-list {
+  overflow: hidden;
+}
+#choose-section .row {
+  align-items: center;
+}
+
+.f-input:focus-visible {
+  outline: none;
+}
+textarea:focus-visible {
+  outline: none;
+}
+textarea::-webkit-input-placeholder {
+    font-family: "Inter", sans-serif;
+}
+
+textarea::-moz-placeholder {
+    font-family: "Inter", sans-serif;
+}
+
+textarea:-ms-input-placeholder {
+    font-family: "Inter", sans-serif;
+}
+
+textarea::placeholder {
+    font-family: "Inter", sans-serif;
 }
